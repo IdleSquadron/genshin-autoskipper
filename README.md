@@ -8,4 +8,4 @@ Instructions:
 1) Run autoskip_dialogue.exe as Administrator
 2) Follow program instructions and enjoy!
 
-***Remember**: Using automation tools with Genshin Impact violates the game's Terms of Service and may result in account penalties including permanent bans. Use at your own risk.*
+***WARNING**: Using automation tools with Genshin Impact violates the game's Terms of Service and may result in account penalties including permanent bans. Use at your own risk.*
